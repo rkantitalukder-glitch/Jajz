@@ -1,0 +1,6 @@
+{
+  "name": "KeyVault Command",
+  "description": "HWID license admin console synced via GitHub Contents API for managing Userkey.txt licenses, bans, and Update.json releases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
